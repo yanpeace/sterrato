@@ -1,0 +1,1 @@
+function e(e){let t=new AbortController;return setTimeout(()=>t.abort(),e),t.signal}function t(e,t){return new Promise((n,r)=>{let i=setTimeout(()=>r(Error(`Tempo scaduto`)),t);e.then(n,r).finally(()=>clearTimeout(i))})}export{t as n,e as t};
