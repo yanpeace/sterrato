@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{i as t}from"./react-BNCMh3YF.js";var n=e(t(),1),r=new Set;function i(e){let t=()=>(0,n.lazy)(()=>e().catch(e=>{throw r.add(i),e})),i=()=>{a=t()},a=t();return e=>(0,n.createElement)(a,e)}function a(){r.forEach(e=>e()),r.clear()}export{a as n,i as t};
